@@ -6,6 +6,10 @@
 
 This repo enters the make.fun bounty “Promote make.fun's make-your-own-bounty post on X”. The entry is a quote post by @IyangYouname of [make.fun's post](https://x.com/makefunai/status/2124915864336236646), with its own photo, inviting people to say what bounty they would create. `main.ts` validates `POST.json` and copies it to the output directory where the grader reads it.
 
+## Which address counts
+
+An HTTPS X or Twitter status URL names the entry by its handle and numeric status ID. A trailing slash and query parameters from X's share sheet are accepted because they do not change the post; the printed address strips them to the canonical `https://x.com/<handle>/status/<id>` form. Profile links, HTTP links, and fragments are rejected because they do not provide that unambiguous status address.
+
 ## Run
 
 ```sh
